@@ -18,12 +18,26 @@ Open-source tools for Arch Linux and beyond - designed with you in mind.
 * **[Aqueous](https://github.com/Seafoam-Labs/Aqueous):** Zig based compositor and window manager inspired by [River](https://codeberg.org/river/river).
 * **[Pori](https://github.com/Seafoam-Labs/Pori):** An easy systemd drive mounter.
 
-### Powered by
+## Sponsors
 
-<a href="https://jb.gg/OpenSource">
+<a href="https://www.cdn77.com/sponsorship">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.jetbrains.com/company/brand/img/logo_jb_dos_3.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.svg">
-    <img alt="JetBrains logo." src="https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cdn77-white.svg">
+    <img alt="CDN77 logo." width="217" src="assets/cdn77.svg">
   </picture>
 </a>
+
+CDN77 supports Seafoam Labs through their open-source sponsorship program.
+
+## Supported by
+
+<a href="https://www.jetbrains.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/jetbrains-white.svg">
+    <img alt="JetBrains logo." width="298" src="assets/jetbrains.svg">
+  </picture>
+</a>
+
+Product subscriptions provided by JetBrains' [open-source support program](https://jb.gg/OpenSource).
+
+Copyright © 2026 JetBrains s.r.o. JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.
