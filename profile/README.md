@@ -40,4 +40,4 @@ CDN77 supports Seafoam Labs through their open-source sponsorship program.
 
 Product subscriptions provided by JetBrains' [open-source support program](https://jb.gg/OpenSource).
 
-Copyright © 2026 JetBrains s.r.o. JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.
+<sub>Copyright © 2026 JetBrains s.r.o. JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.</sub>
