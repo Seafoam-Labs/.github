@@ -8,7 +8,7 @@
 Open-source tools for Arch Linux and beyond - designed with you in mind.
 
 * **Website:** https://www.seafoam-labs.org/
-* **Fluxer:** https://fluxer.gg/vOjrMXcE
+* **Fluxer:** https://fluxer.gg/seafoam-labs
 * **Contact:** developers@seafoam-labs.org
 * **Patreon:** https://www.patreon.com/cw/SeafoamLabs
 
